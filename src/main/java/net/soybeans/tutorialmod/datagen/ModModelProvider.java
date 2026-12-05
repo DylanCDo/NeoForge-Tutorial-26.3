@@ -28,5 +28,6 @@ public class ModModelProvider extends ModelProvider {
         blockModels.createTrivialCube(ModBlocks.BISMUTH_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.BISMUTH_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_BISMUTH_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.MAGIC_BLOCK.get());
     }
 }

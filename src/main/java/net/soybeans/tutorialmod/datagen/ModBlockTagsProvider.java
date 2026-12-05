@@ -21,7 +21,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider{
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(ModBlocks.getRK(ModBlocks.BISMUTH_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.BISMUTH_ORE.get()))
-                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_BISMUTH_ORE.get()));
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_BISMUTH_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.MAGIC_BLOCK.get()));
 
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.BISMUTH_BLOCK.unwrapKey().orElseThrow())
