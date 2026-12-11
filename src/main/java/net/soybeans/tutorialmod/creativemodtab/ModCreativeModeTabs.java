@@ -31,6 +31,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RAW_BISMUTH);
 
                         output.accept(ModItems.METAL_DETECTOR);
+
+                        output.accept(ModItems.ONION);
                     })
                     .build()
 
