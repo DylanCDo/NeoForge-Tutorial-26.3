@@ -8,6 +8,8 @@
 
   "item.tutorialmod.onion": "Onion",
 
+  "item.tutorialmod.end_fire_starter": "End Fire Starter",
+
   "block.tutorialmod.magic_block": "Magic_Block",
 
   "block.tutorialmod.bismuth_block": "Block of Bismuth",
@@ -15,5 +17,8 @@
   "block.tutorialmod.deepslate_bismuth_ore": "Bismuth Deepslate Ore",
 
   "creativetab.tutorialmod.bismuth_items": "Bismuth Items",
-  "creativetab.tutorialmod.bismuth_blocks": "Bismuth Blocks"
+  "creativetab.tutorialmod.bismuth_blocks": "Bismuth Blocks",
+
+  "tootlip.tutorialmod.onion.tooltip": "Onion?",
+  "tooltip.tutorialmod.magic_block.tooltip": "Quite a magical block :D!"
 }
